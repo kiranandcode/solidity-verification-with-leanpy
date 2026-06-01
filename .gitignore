@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+*.egg-info/
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+lean/.lake/
+contracts/nouns/cache/
+contracts/nouns/lib/
+contracts/nouns/out/
+.claude/
